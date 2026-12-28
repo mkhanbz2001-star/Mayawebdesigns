@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio · Maya Web Design &amp; Care</title>
+<meta name="description" content="16 sample websites by Maya for cafés, salons, trades, fitness, professional services, shops and more.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Maya · Web Design &amp; Care">
+<meta property="og:title" content="16 sample websites · Maya Web Design &amp; Care">
+<meta property="og:description" content="See sample websites for cafés, salons, trades, fitness, shops and more.">
+<meta property="og:image" content="https://mayawebdesigns.pages.dev/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://mayawebdesigns.pages.dev/portfolio">
+<link rel="canonical" href="https://mayawebdesigns.pages.dev/portfolio">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.tools-bar{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-bottom:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:15px;font-weight:500;min-height:44px;padding:8px 16px;border-radius:99px;border:1.5px solid #C8D2DF;background:#fff;color:var(--navy);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.search{position:relative;flex:0 1 300px}
+.search input{width:100%;font:inherit;font-size:16px;padding:12px 14px 12px 42px;border:1.5px solid #C8D2DF;border-radius:10px;background:#fff}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%)}
+.count{font-size:15px;color:var(--muted);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:20px}
+.item{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:box-shadow .2s,transform .2s}
+.item:hover{box-shadow:0 18px 36px -20px rgba(14,42,71,.4);transform:translateY(-2px)}
+.item[hidden]{display:none}
+.ph{height:200px;background:center/cover;padding:14px;display:flex;align-items:flex-start}
+.tag{background:rgba(255,255,255,.92);color:var(--navy);font-size:13px;font-weight:600;padding:5px 11px;border-radius:99px}
+.body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.body h2{font-size:22px}
+.body p{font-size:15px;margin:0;color:var(--text)}
+.meta{margin-top:auto;padding-top:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px}
+.style{color:var(--muted)}
+.go{color:var(--blue);font-weight:600}
+.empty{padding:40px;text-align:center;color:var(--muted);background:#fff;border:1px dashed #C8D2DF;border-radius:14px}
+</style>
+</head>
+<body>
+
+<nav class="top" aria-label="Main">
+<div class="wrap">
+<a class="logo" href="index.html"><b>Maya</b><span>Web Design &amp; Care</span></a>
+<ul>
+<li><a href="index.html#prices">Prices</a></li>
+<li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+<li><a href="index.html#faq">FAQ</a></li>
+<li><a href="index.html#about">About</a></li>
+<li><a class="btn" href="index.html#contact">Free mockup</a></li>
+</ul>
+</div>
+</nav>
+
+<header class="hero" style="padding:56px 0 40px;border-bottom:1px solid var(--line)">
+<div class="wrap"><div class="copy">
+<h1 style="font-size:clamp(34px,5vw,52px)">Find a website like yours</h1>
+<p class="lead">16 sample websites for different kinds of local business, each with its own design. Pick your type of business to see what yours could look like.</p>
+</div></div>
+</header>
+
+<main>
+<section class="soft" style="padding-top:40px">
+<div class="wrap">
+<div class="tools-bar">
+<div class="chips" role="group" aria-label="Filter by type of business">
+<button type="button" class="chip" data-c="all" aria-pressed="true">All</button>
+<button type="button" class="chip" data-c="food" aria-pressed="false">Food &amp; drink</button>
+<button type="button" class="chip" data-c="beauty" aria-pressed="false">Hair &amp; beauty</button>
+<button type="button" class="chip" data-c="home" aria-pressed="false">Home services</button>
+<button type="button" class="chip" data-c="fitness" aria-pressed="false">Health &amp; fitness</button>
+<button type="button" class="chip" data-c="pro" aria-pressed="false">Professional</button>
+<button type="button" class="chip" data-c="cars" aria-pressed="false">Cars</button>
+<button type="button" class="chip" data-c="events" aria-pressed="false">Events</button>
+<button type="button" class="chip" data-c="pets" aria-pressed="false">Pets</button>
+<button type="button" class="chip" data-c="child" aria-pressed="false">Childcare</button>
+<button type="button" class="chip" data-c="shop" aria-pressed="false">Shops</button>
+</div>
+<label class="search"><span class="hidden">Search samples</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B6776" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Search, e.g. salon or garage"></label>
+</div>
+<p class="count" id="count" aria-live="polite">Showing all 16 sample websites</p>
+<div class="grid" id="grid">
+<a class="item" href="work/cafe.html" data-c="food" data-s="café hazel & hearth neighbourhood coffee house with menu, catering and opening hours. warm and cosy">
+<div class="ph" style="background-image:url(work/img/cafe-table.jpg)"><span class="tag">Café</span></div>
+<div class="body"><h2>Hazel &amp; Hearth</h2><p>Neighbourhood coffee house with menu, catering and opening hours.</p><div class="meta"><span class="style">Warm and cosy</span><span class="go">View site &rarr;</span></div></div>
+</a>
+<a class="item" href="work/restaurant.html" data-c="food" data-s="restaurant saffron lane indian kitchen with a tabbed menu and table booking. rich and elegant">
+<div class="ph" style="background-image:url(work/img/restaurant-thali.jpg)"><span class="tag">Restaurant</span></div>
+<div class="body"><h2>Saffron Lane</h2><p>Indian kitchen with a tabbed menu and table booking.</p><div class="meta"><span class="style">Rich and elegant</span><span class="go">View site &rarr;</span></div></div>
+</a>
+<a class="item" href="work/cakes.html" data-c="food" data-s="cake maker crumb & cherry home baker with a cake gallery, prices and order form. playful and sweet">
+<div class="ph" style="background-image:url(work/img/cake-birthday.jpg)"><span class="tag">Cake maker</span></div>
+<div class="body"><h2>Crumb &amp; Cherry</h2><p>Home baker with a cake gallery, prices and order form.</p><div class="meta"><span class="style">Playful and sweet</span><span class="go">View site &rarr;</span></div></div>
+</a>
+<a class="item" href="work/barber.html" data-c="beauty" data-s="barber sharp & steady barbershop with a menu-board price list and opening hours. dark and bold">
+<div class="ph" style="background-image:url(work/img/barber-cut.jpg)"><span class="tag">Barber</span></div>
+<div class="body"><h2>Sharp &amp; Steady</h2><p>Barbershop with a menu-board price list and opening hours.</p><div class="meta"><span class="style">Dark and bold</span><span class="go">View site &rarr;</span></div></div>
+</a>
+<a class="item" href="work/nails.html" data-c="beauty" data-s="nail & lash salon lilac & lacquer beauty studio with treatments, visit guide and gift vouchers. soft and luxurious">
+<div class="ph" style="background-image:url(work/img/nails-art.jpg)"><span class="tag">Nail &amp; lash salon</span></div>
+<div class="body"><h2>Lilac &amp; Lacquer</h2><p>Beauty studio with treatments, visit guide and gift vouchers.</p><div class="meta"><span class="style">Soft and luxurious</span><span class="go">View site &rarr;</span></div></div>
+</a>
+<a class="item" href="work/plumber.html" data-c="home" data-s="plumber corbel plumbing plumbing and heating firm with emergency callout and quote form. strong and trustworthy">
+<div class="ph" style="background-image:url(work/img/plumber-boiler.jpg)"><span class="tag">Plumber</span></div>
+<div class="body"><h2>Corbel Plumbing</h2><p>Plumbing and heating firm with emergency callout and quote form.</p><div class="meta"><span class="style">Strong and trustworthy</span><span class="go">View site &rarr;</span></div></div>
+</a>
+<a class="item" href="work/cleaning.html" data-c="home" data-s="cleaning company brightnest home cleaners with a working instant-price calculator. fresh and clean">
+<div class="ph" style="background-image:url(work/img/clean-vacuum.jpg)"><span class="tag">Cleaning company</span></div>
+<div class="body"><h2>BrightNest</h2><p>Home cleaners with a working instant-price calculator.</p><div class="meta"><span class="style">Fresh and clean</span><span class="go">View site &rarr;</span></div></div>
+</a>
+<a class="item" href="work/gardener.html" data-c="home" data-s="landscape gardener holloway gardens garden design and maintenance with a featured project. editorial and natural">
+<div class="ph" style="background-image:url(work/img/garden-spade.jpg)"><span class="tag">Landscape gardener</span></div>
+<div class="body"><h2>Holloway Gardens</h2><p>Garden design and maintenance with a featured project.</p><div class="meta"><span class="style">Editorial and natural</span><span class="go">View site &rarr;</span></div></div>
+</a>
+<a class="item" href="work/trainer.html" data-c="fitness" data-s="personal trainer coach dani reeve pt coach with training plans and a free-consult offer. loud and energetic">
+<div class="ph" style="background-image:url(work/img/pt-coach.jpg)"><span class="tag">Personal trainer</span></div>
+<div class="body"><h2>Coach Dani Reeve</h2><p>PT coach with training plans and a free-consult offer.</p><div class="meta"><span class="style">Loud and energetic</span><span class="go">View site &rarr;</span></div></div>
+</a>
+<a class="item" href="work/yoga.html" data-c="fitness" data-s="yoga studio stillwater yoga calm studio with class types, timetable and intro offer. calm and minimal">
+<div class="ph" style="background-image:url(work/img/yoga-class.jpg)"><span class="tag">Yoga studio</span></div>
+<div class="body"><h2>Stillwater Yoga</h2><p>Calm studio with class types, timetable and intro offer.</p><div class="meta"><span class="style">Calm and minimal</span><span class="go">View site &rarr;</span></div></div>
+</a>
+<a class="item" href="work/accountant.html" data-c="pro" data-s="accountant ledgerline fixed-fee accountants with a pricing comparison table. clear and professional">
+<div class="ph" style="background-image:url(work/img/accounts-desk.jpg)"><span class="tag">Accountant</span></div>
+<div class="body"><h2>Ledgerline</h2><p>Fixed-fee accountants with a pricing comparison table.</p><div class="meta"><span class="style">Clear and professional</span><span class="go">View site &rarr;</span></div></div>
+</a>
+<a class="item" href="work/garage.html" data-c="cars" data-s="garage & mot northfold motors independent garage with number-plate booking and fixed prices. industrial and punchy">
+<div class="ph" style="background-image:url(work/img/garage-engine.jpg)"><span class="tag">Garage &amp; MOT</span></div>
+<div class="body"><h2>Northfold Motors</h2><p>Independent garage with number-plate booking and fixed prices.</p><div class="meta"><span class="style">Industrial and punchy</span><span class="go">View site &rarr;</span></div></div>
+</a>
+<a class="item" href="work/photographer.html" data-c="events" data-s="wedding photographer ivy & ember wedding photographer with a full-screen gallery and packages. dark and cinematic">
+<div class="ph" style="background-image:url(work/img/wed-3.jpg)"><span class="tag">Wedding photographer</span></div>
+<div class="body"><h2>Ivy &amp; Ember</h2><p>Wedding photographer with a full-screen gallery and packages.</p><div class="meta"><span class="style">Dark and cinematic</span><span class="go">View site &rarr;</span></div></div>
+</a>
+<a class="item" href="work/groomer.html" data-c="pets" data-s="dog groomer suds & snouts dog grooming with prices by size and puppy grooms. bright and friendly">
+<div class="ph" style="background-image:url(work/img/dog-fluffy.jpg)"><span class="tag">Dog groomer</span></div>
+<div class="body"><h2>Suds &amp; Snouts</h2><p>Dog grooming with prices by size and puppy grooms.</p><div class="meta"><span class="style">Bright and friendly</span><span class="go">View site &rarr;</span></div></div>
+</a>
+<a class="item" href="work/nursery.html" data-c="child" data-s="day nursery puddle & pine nursery with rooms by age, daily routine, fees and visit form. gentle and friendly">
+<div class="ph" style="background-image:url(work/img/nursery-shelves.jpg)"><span class="tag">Day nursery</span></div>
+<div class="body"><h2>Puddle &amp; Pine</h2><p>Nursery with rooms by age, daily routine, fees and visit form.</p><div class="meta"><span class="style">Gentle and friendly</span><span class="go">View site &rarr;</span></div></div>
+</a>
+<a class="item" href="work/florist.html" data-c="shop" data-s="florist shop fern & fennel online flower shop with basket, subscriptions and delivery. romantic and refined">
+<div class="ph" style="background-image:url(work/img/florist-wrapping.jpg)"><span class="tag">Florist shop</span></div>
+<div class="body"><h2>Fern &amp; Fennel</h2><p>Online flower shop with basket, subscriptions and delivery.</p><div class="meta"><span class="style">Romantic and refined</span><span class="go">View site &rarr;</span></div></div>
+</a>
+</div>
+<p class="empty" id="empty" hidden>No sample for that yet. I can design one for your business for free: <a href="index.html#contact">get a free mockup</a>.</p>
+<p class="note" style="margin-top:28px">These businesses are made up, so I could show a range of styles. Don't see your type of business? I'll design a free homepage mockup for you.</p>
+</div>
+</section>
+</main>
+
+<section class="contact">
+<div class="wrap" style="justify-content:space-between;align-items:center">
+<div class="contact-text"><h2>Like what you see?</h2><p>Get a free homepage mockup for your business within 48 hours. No obligation.</p></div>
+<a class="btn" href="index.html#contact">Get my free mockup</a>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<p>© 2026 Maya · Web Design &amp; Care</p>
+<p><a href="index.html">Home</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:mayawebdesigns@outlook.com">mayawebdesigns@outlook.com</a></p>
+</div>
+</footer>
+<script>
+{const chips=[...document.querySelectorAll('.chip')],items=[...document.querySelectorAll('.item')],q=document.getElementById('q'),count=document.getElementById('count'),empty=document.getElementById('empty');let cat='all';
+const run=()=>{const t=q.value.trim().toLowerCase();let n=0;items.forEach(i=>{const ok=(cat==='all'||i.dataset.c===cat)&&(!t||i.dataset.s.includes(t));i.hidden=!ok;if(ok)n++});
+count.textContent=n===items.length?'Showing all '+n+' sample websites':'Showing '+n+' of '+items.length+' sample websites';empty.hidden=n>0};
+chips.forEach(c=>c.addEventListener('click',()=>{chips.forEach(x=>x.setAttribute('aria-pressed',x===c));cat=c.dataset.c;run()}));
+q.addEventListener('input',run);
+const h=location.hash.slice(1);if(h){const c=chips.find(x=>x.dataset.c===h);if(c)c.click()}}
+</script>
+</body>
+</html>

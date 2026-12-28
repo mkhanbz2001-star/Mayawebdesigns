@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sharp &amp; Steady Barbers | Sample website by Maya</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#111;color:#EDE6DA;font:16px/1.6 Inter,system-ui,sans-serif}
+a{color:#C9A45C}
+.sbar{background:#000;color:#bbb;font-size:13px;padding:8px 20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.sbar a{color:#7FD1C5;font-weight:600}
+h1,h2,h3,.bebas{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spacing:.02em;margin:0;line-height:.95}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+nav{position:absolute;left:0;right:0;z-index:2}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px;flex-wrap:wrap;gap:12px}
+.logo{font-family:'Bebas Neue';font-size:30px;color:#EDE6DA;text-decoration:none;letter-spacing:.06em}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:26px;flex-wrap:wrap;align-items:center}
+nav ul a{color:#EDE6DA;text-decoration:none;font-weight:500;font-size:15px}
+.btn{display:inline-block;background:#C9A45C;color:#111;text-decoration:none;font-weight:600;padding:14px 26px;letter-spacing:.04em;text-transform:uppercase;font-size:14px}
+.hero{position:relative;min-height:640px;display:flex;align-items:flex-end;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.15) 40%,rgba(0,0,0,.85)),url(img/barber-cut.jpg) center/cover}
+.hero .wrap{padding-bottom:64px;width:100%}
+.hero h1{font-size:clamp(64px,11vw,150px);color:#fff}
+.hero p{max-width:520px;font-size:18px;margin:18px 0 28px;color:#E5DDD0}
+.strip{border-top:1px solid #2a2a2a;border-bottom:1px solid #2a2a2a}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:18px;padding-bottom:18px;font-size:14px;text-transform:uppercase;letter-spacing:.12em;color:#C9A45C}
+section{padding:88px 0}
+.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px 72px}
+.board h2{font-size:64px;color:#fff;margin-bottom:8px}
+.item{display:flex;align-items:baseline;gap:12px;padding:14px 0;border-bottom:1px solid #2a2a2a}
+.item b{font-weight:600;color:#fff;font-size:17px}
+.item span.dots{flex:1;border-bottom:2px dotted #444;transform:translateY(-4px)}
+.item em{font-style:normal;font-family:'Bebas Neue';font-size:28px;color:#C9A45C}
+.item small{display:block;color:#999;font-size:14px}
+.shop{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0;background:#1a1a1a}
+.shop img{width:100%;height:100%;min-height:380px;object-fit:cover;display:block}
+.shop div{padding:56px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.shop h2{font-size:72px;color:#fff}
+.hours{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;background:#2a2a2a;margin-top:40px}
+.hours div{background:#111;padding:22px;text-align:center}
+.hours b{display:block;font-family:'Bebas Neue';font-size:30px;color:#fff;font-weight:400}
+footer{border-top:1px solid #2a2a2a;padding:36px 0;font-size:14px;color:#999}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+</head>
+<body>
+<div class="sbar"><span>Sample website designed by Maya. This business is made up.</span><a href="../portfolio.html">&larr; Back to portfolio</a></div>
+<nav><div class="wrap"><a class="logo" href="#">Sharp &amp; Steady</a><ul><li><a href="#prices">Prices</a></li><li><a href="#shop">The shop</a></li><li><a href="#hours">Hours</a></li><li><a class="btn" href="#">Book a chair</a></li></ul></div></nav>
+<header class="hero"><div class="wrap">
+<h1>Clean fades.<br>Sharp beards.</h1>
+<p>A proper neighbourhood barbers. Hot towels, straight razors and no rush. Walk in or book your chair online.</p>
+<a class="btn" href="#">Book online</a>
+</div></header>
+<div class="strip"><div class="wrap"><span>Walk-ins welcome</span><span>Card &amp; cash</span><span>Kids cuts Mon to Thu</span><span>Late night Thursday</span></div></div>
+<main>
+<section id="prices"><div class="wrap board">
+<div>
+<h2>Cuts</h2>
+<div class="item"><div><b>Skin fade</b><small>Clipper and scissor finish</small></div><span class="dots"></span><em>£22</em></div>
+<div class="item"><div><b>Classic cut</b><small>Scissors on top, tidy back and sides</small></div><span class="dots"></span><em>£19</em></div>
+<div class="item"><div><b>Buzz cut</b><small>One length all over</small></div><span class="dots"></span><em>£12</em></div>
+<div class="item"><div><b>Kids cut</b><small>Under 12s</small></div><span class="dots"></span><em>£14</em></div>
+</div>
+<div>
+<h2>Beards &amp; shaves</h2>
+<div class="item"><div><b>Beard shape-up</b><small>Line-up, trim and oil</small></div><span class="dots"></span><em>£12</em></div>
+<div class="item"><div><b>Hot towel shave</b><small>Straight razor, two hot towels</small></div><span class="dots"></span><em>£24</em></div>
+<div class="item"><div><b>Cut &amp; beard</b><small>The full works</small></div><span class="dots"></span><em>£30</em></div>
+<div class="item"><div><b>Senior cut</b><small>Over 65s, Mon to Wed</small></div><span class="dots"></span><em>£14</em></div>
+</div>
+</div></section>
+<section id="shop" style="padding:0"><div class="shop">
+<img src="img/barber-shop.jpg" alt="Barber chairs and mirrors inside the shop">
+<div><h2>Pull up<br>a chair</h2><p>Four chairs, good coffee and the football on. Every barber here has at least five years behind the clippers, so you'll leave looking sharp every time.</p><a class="btn" style="align-self:flex-start" href="#">See available times</a></div>
+</div></section>
+<section id="hours"><div class="wrap">
+<h2 style="font-size:64px;color:#fff">Opening hours</h2>
+<div class="hours">
+<div><b>Mon to Wed</b>9am – 6pm</div><div><b>Thursday</b>9am – 8pm</div><div><b>Friday</b>9am – 7pm</div><div><b>Saturday</b>8am – 5pm</div><div><b>Sunday</b>Closed</div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap"><span class="bebas" style="font-size:24px;color:#EDE6DA">Sharp &amp; Steady Barbers</span><span>21 Station Parade · 01632 960214</span><a href="../index.html">Website by Maya</a></div></footer>
+</body>
+</html>

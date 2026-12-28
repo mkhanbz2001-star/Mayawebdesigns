@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northfold Motors | Sample website by Maya</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#EFEFEC;color:#141414;font:17px/1.6 Barlow,system-ui,sans-serif}
+.sbar{background:#15181D;color:#ddd;font-size:13px;padding:8px 20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.sbar a{color:#7FD1C5;font-weight:600}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase;margin:0;line-height:.95}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.top{background:#141414;color:#fff}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:16px;padding-bottom:16px}
+.logo{font-family:'Barlow Condensed';font-weight:800;font-size:30px;color:#fff;text-decoration:none;text-transform:uppercase;letter-spacing:.02em}
+.logo span{background:#FFC800;color:#141414;padding:0 6px;margin-left:4px}
+.top ul{list-style:none;margin:0;padding:0;display:flex;gap:24px;flex-wrap:wrap;font-weight:600}
+.top ul a{color:#fff;text-decoration:none}
+.hazard{height:12px;background:repeating-linear-gradient(135deg,#FFC800 0 18px,#141414 18px 36px)}
+.hero{background:linear-gradient(90deg,rgba(20,20,20,.92) 35%,rgba(20,20,20,.2)),url(img/garage-engine.jpg) center/cover;color:#fff}
+.hero .wrap{padding-top:80px;padding-bottom:80px;display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-between}
+.hero .copy{flex:1 1 440px}
+.hero h1{font-size:clamp(56px,8vw,104px)}
+.hero h1 span{color:#FFC800}
+.hero p{font-size:19px;color:#DADADA;max-width:480px}
+.book{flex:0 1 380px;background:#fff;color:#141414;padding:28px;display:flex;flex-direction:column;gap:14px;border-top:8px solid #FFC800}
+.book h2{font-size:34px}
+.book label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+.plate{font-family:'Barlow Condensed';font-weight:800;font-size:30px;text-transform:uppercase;text-align:center;letter-spacing:.08em;background:#FFC800;border:3px solid #141414;border-radius:6px;padding:8px;width:100%}
+.book select{font:inherit;font-size:16px;padding:12px;border:2px solid #141414;border-radius:0;background:#fff}
+.btn{display:inline-block;text-align:center;background:#141414;color:#FFC800;text-decoration:none;font-family:'Barlow Condensed';font-weight:800;text-transform:uppercase;font-size:22px;letter-spacing:.04em;padding:14px 24px;border:0;cursor:pointer}
+section{padding:84px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:4px}
+.tile{background:#fff;padding:30px;display:flex;flex-direction:column;gap:6px;min-height:200px}
+.tile h3{font-size:32px}
+.tile .p{margin-top:auto;font-family:'Barlow Condensed';font-weight:800;font-size:38px}
+.tile.y{background:#FFC800}
+.sec{font-size:clamp(44px,6vw,72px);margin-bottom:28px}
+.why{background:#141414;color:#DADADA}
+.why .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:36px}
+.why h2{color:#FFC800;font-size:clamp(44px,6vw,72px);grid-column:1/-1}
+.why h3{color:#fff;font-size:28px;margin-bottom:6px}
+footer{padding:28px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#141414;font-weight:600}
+</style>
+</head>
+<body>
+<div class="sbar"><span>Sample website designed by Maya. This business is made up.</span><a href="../portfolio.html">&larr; Back to portfolio</a></div>
+<div class="top"><div class="wrap"><a class="logo" href="#">Northfold<span>Motors</span></a><ul><li><a href="#services">Services</a></li><li><a href="#why">Why us</a></li><li><a href="tel:01632960845">01632 960845</a></li></ul></div></div>
+<div class="hazard"></div>
+<header class="hero"><div class="wrap">
+<div class="copy"><h1>MOT, service<br>&amp; repairs. <span>Sorted.</span></h1><p>Independent garage with honest prices and no upselling. Free courtesy car on all major services, and a photo of every problem we find before we fix it.</p></div>
+<form class="book" onsubmit="event.preventDefault()">
+<h2>Book in 60 seconds</h2>
+<label>Your registration<input class="plate" id="g-reg" type="text" value="AB12 CDE" aria-label="Vehicle registration"></label>
+<label>What do you need?<select id="g-svc"><option>MOT</option><option>Full service</option><option>MOT and service</option><option>Repair or diagnostic</option></select></label>
+<label>Preferred day<select id="g-day"><option>As soon as possible</option><option>This week</option><option>Next week</option></select></label>
+<button class="btn" type="submit">Check availability</button>
+</form>
+</div></header>
+<main>
+<section id="services"><div class="wrap">
+<h2 class="sec">Fixed prices</h2>
+<div class="grid">
+<div class="tile y"><h3>MOT test</h3><p>While you wait or drop off. Free retest within 10 days.</p><div class="p">£45</div></div>
+<div class="tile"><h3>Interim service</h3><p>Oil and filter change, 40-point check.</p><div class="p">£129</div></div>
+<div class="tile"><h3>Full service</h3><p>Every filter, plugs and an 80-point check.</p><div class="p">£219</div></div>
+<div class="tile"><h3>Diagnostics</h3><p>Warning light on? We'll find out why.</p><div class="p">£49</div></div>
+</div>
+<p style="font-size:14px;margin-top:14px">Sample prices for illustration. Prices for most cars, including VAT.</p>
+</div></section>
+<section id="why" class="why"><div class="wrap">
+<h2>Why drivers come back</h2>
+<div><h3>Photo first</h3><p>We text you a photo of any problem before doing any extra work.</p></div>
+<div><h3>No upselling</h3><p>If it can wait, we'll tell you. If it can't, we'll explain why.</p></div>
+<div><h3>Courtesy car</h3><p>Free on all major services, subject to availability.</p></div>
+<div><h3>Local &amp; independent</h3><p>Family-run, with the same mechanics looking after your car every time.</p></div>
+</div></section>
+</main>
+<div class="hazard"></div>
+<footer><div class="wrap"><span>Northfold Motors · Unit 4, Brook Industrial Estate · 01632 960845</span><a href="../index.html">Website by Maya</a></div></footer>
+</body>
+</html>

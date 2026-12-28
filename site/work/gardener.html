@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holloway Gardens | Sample website by Maya</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#F4F1E8;color:#23412E;font:17px/1.7 'Work Sans',system-ui,sans-serif}
+.sbar{background:#15181D;color:#ddd;font-size:13px;padding:8px 20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.sbar a{color:#7FD1C5;font-weight:600}
+h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:500;margin:0;line-height:1.1}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+nav .wrap{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:12px;padding-top:26px;padding-bottom:26px;border-bottom:1px solid #CFC8B3}
+.logo{font-family:Lora;font-size:26px;color:#23412E;text-decoration:none;font-weight:600}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:28px;flex-wrap:wrap;font-size:15px}
+nav ul a{color:#23412E;text-decoration:none}
+.intro{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:24px 64px;padding:56px 0 40px;align-items:end}
+.intro h1{font-size:clamp(46px,6.5vw,92px);letter-spacing:-.02em}
+.intro h1 i{color:#6E8B3D}
+.intro p{font-size:19px;max-width:460px;margin:0 0 18px}
+.btn{display:inline-block;background:#23412E;color:#F4F1E8;text-decoration:none;padding:15px 28px;font-weight:500}
+.hero-img{width:100%;height:min(62vw,620px);object-fit:cover;display:block}
+.cap{font-size:14px;color:#5E6B5C;margin-top:10px;font-style:italic;font-family:Lora}
+section{padding:96px 0}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));border-top:1px solid #CFC8B3}
+.svc div{padding:28px 28px 28px 0;border-bottom:1px solid #CFC8B3}
+.svc h3{font-size:28px;margin-bottom:8px}
+.svc p{margin:0;color:#4A5A48}
+.label{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#6E8B3D;margin-bottom:14px}
+.project{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:48px;align-items:center}
+.project img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.project h2{font-size:clamp(34px,4vw,48px);margin-bottom:16px}
+.project dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px;margin:24px 0 0}
+.project dt{font-weight:500;color:#6E8B3D}
+.project dd{margin:0}
+.season{background:#23412E;color:#E4E9DA}
+.season .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:32px}
+.season h2{color:#fff;font-size:40px;grid-column:1/-1}
+.season h3{color:#C7D9A0;font-size:24px;margin-bottom:6px}
+.contact{text-align:center;max-width:720px;margin:0 auto}
+.contact h2{font-size:clamp(36px,5vw,56px);margin-bottom:16px}
+footer{border-top:1px solid #CFC8B3;padding:30px 0;font-size:15px;color:#5E6B5C}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#23412E}
+</style>
+</head>
+<body>
+<div class="sbar"><span>Sample website designed by Maya. This business is made up.</span><a href="../portfolio.html">&larr; Back to portfolio</a></div>
+<nav><div class="wrap"><a class="logo" href="#">Holloway Gardens</a><ul><li><a href="#services">Services</a></li><li><a href="#work">Our work</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+<header class="wrap">
+<div class="intro">
+<h1>Gardens that grow <i>with you</i></h1>
+<div><p>Garden design, planting and year-round maintenance for homes across the county. Calm, considered spaces that look good in every season.</p><a class="btn" href="#contact">Arrange a garden visit</a></div>
+</div>
+<img class="hero-img" src="img/garden-spade.jpg" alt="Clipped box hedge with alliums and a spade in a sunny garden">
+<p class="cap">Box balls and alliums in a cottage-style border.</p>
+</header>
+<main>
+<section id="services"><div class="wrap">
+<p class="label">What we do</p>
+<div class="svc">
+<div><h3>Garden design</h3><p>Planting plans and layouts drawn up around how you use your space.</p></div>
+<div><h3>Planting</h3><p>Borders, hedges and trees chosen for your soil and light.</p></div>
+<div><h3>Maintenance</h3><p>Weekly, fortnightly or seasonal visits to keep it looking its best.</p></div>
+<div><h3>Hard landscaping</h3><p>Paths, patios, raised beds and gravel gardens.</p></div>
+</div>
+</div></section>
+<section id="work" style="padding-top:0"><div class="wrap project">
+<img src="img/garden-hedges.jpg" alt="Formal knot garden with clipped hedges and gravel path">
+<div>
+<p class="label">Recent project</p>
+<h2>A knot garden, restored</h2>
+<p>Overgrown hedging was cut back, gaps replanted and a fresh gravel path laid, bringing a tired formal garden back to its original shape.</p>
+<dl><dt>Timescale</dt><dd>Six weeks across spring</dd><dt>Work</dt><dd>Hedge renovation, planting, gravel path</dd><dt>Ongoing</dt><dd>Monthly maintenance visits</dd></dl>
+</div>
+</div></section>
+<section class="season"><div class="wrap">
+<h2>Through the seasons</h2>
+<div><h3>Spring</h3><p>Planting, mulching and the first lawn cuts.</p></div>
+<div><h3>Summer</h3><p>Hedge trimming, deadheading and watering plans.</p></div>
+<div><h3>Autumn</h3><p>Bulb planting, leaf clearing and pruning.</p></div>
+<div><h3>Winter</h3><p>Structural pruning, design work and repairs.</p></div>
+</div></section>
+<section id="contact"><div class="wrap contact">
+<h2>Let's walk your garden</h2>
+<p>We'll visit, listen to what you'd like and send a written quote within a week. Visits are free within 15 miles.</p>
+<a class="btn" href="#">Book a free visit</a>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Holloway Gardens · 01632 960553 · hello@hollowaygardens.example</span><a href="../index.html">Website by Maya</a></div></footer>
+</body>
+</html>

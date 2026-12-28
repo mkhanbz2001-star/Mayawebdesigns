@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saffron Lane Indian Kitchen | Sample website by Maya</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#FBF5EA;color:#2A2420;font:17px/1.6 Karla,system-ui,sans-serif}
+.sbar{background:#15181D;color:#ddd;font-size:13px;padding:8px 20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.sbar a{color:#7FD1C5;font-weight:600}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:600;margin:0;line-height:1.08}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));background:#0F3B3A;color:#F4E9D8}
+.hero .copy{padding:40px clamp(24px,5vw,72px) 64px;display:flex;flex-direction:column;gap:22px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:40px}
+.logo{font-family:'Playfair Display';font-size:26px;color:#E8A33D;text-decoration:none}
+nav a.l{color:#F4E9D8;text-decoration:none;margin-left:22px;font-weight:600;font-size:15px}
+.hero h1{font-size:clamp(46px,6vw,76px);color:#fff}
+.hero h1 i{color:#E8A33D}
+.hero img{width:100%;height:100%;min-height:420px;object-fit:cover;display:block}
+.btn{display:inline-block;background:#E8A33D;color:#1E1A15;text-decoration:none;font-weight:600;padding:15px 28px;border-radius:4px;border:0;font:inherit;font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;color:#F4E9D8;border:1.5px solid #F4E9D8}
+.info{display:flex;flex-wrap:wrap;gap:12px 28px;font-size:15px;color:#CFE0DC}
+section{padding:88px 0}
+.center{text-align:center;max-width:640px;margin:0 auto 36px}
+.center h2{font-size:52px}
+.center p{color:#6B5E52}
+.tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:36px}
+.tabs button{font:inherit;font-weight:600;padding:12px 24px;border-radius:99px;border:1.5px solid #0F3B3A;background:transparent;color:#0F3B3A;cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{background:#0F3B3A;color:#fff}
+.dishes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:8px 56px;max-width:980px;margin:0 auto}
+.dish{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid #E6DBC8}
+.dish h3{font-size:22px}
+.dish p{margin:4px 0 0;color:#6B5E52;font-size:15px}
+.dish b{font-family:'Playfair Display';font-size:20px;color:#B5651D;white-space:nowrap}
+.veg{display:inline-block;font-size:11px;font-weight:600;color:#2F7A50;border:1px solid #2F7A50;border-radius:4px;padding:1px 5px;margin-left:6px;vertical-align:middle;font-family:Karla}
+.band{position:relative;min-height:420px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(15,59,58,.92),rgba(15,59,58,.4)),url(img/restaurant-samosas.jpg) center/cover;color:#F4E9D8}
+.band h2{font-size:clamp(36px,5vw,56px);color:#fff;max-width:560px}
+.band p{max-width:480px}
+form.book{background:#fff;border-radius:12px;padding:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;max-width:900px;margin:0 auto;box-shadow:0 20px 40px -24px rgba(15,59,58,.4)}
+form.book label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:14px}
+form.book input,form.book select{font:inherit;font-size:16px;padding:12px;border:1.5px solid #D7CBB7;border-radius:6px;background:#fff}
+form.book .btn{align-self:end;min-height:48px}
+footer{background:#0F3B3A;color:#CFE0DC;padding:36px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#E8A33D}
+</style>
+</head>
+<body>
+<div class="sbar"><span>Sample website designed by Maya. This business is made up.</span><a href="../portfolio.html">&larr; Back to portfolio</a></div>
+<header class="hero">
+<div class="copy">
+<nav><a class="logo" href="#">Saffron Lane</a><span><a class="l" href="#menu">Menu</a><a class="l" href="#book">Book</a><a class="l" href="#">Takeaway</a></span></nav>
+<h1>Home-style Indian cooking, <i>made with love</i></h1>
+<p>Slow-cooked curries, fresh breads from the tandoor and family recipes passed down three generations.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#book">Book a table</a><a class="btn ghost" href="#">Order takeaway</a></div>
+<div class="info"><span>Open Tue to Sun from 5pm</span><span>Vegetarian &amp; vegan friendly</span><span>Free delivery within 3 miles</span></div>
+</div>
+<img src="img/restaurant-thali.jpg" alt="Thali with rice, paneer curry, dal and poppadoms">
+</header>
+<main>
+<section id="menu"><div class="wrap">
+<div class="center"><h2>Our menu</h2><p>Spice levels can be adjusted. Please tell us about any allergies when you order.</p></div>
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-t="starters">Starters</button>
+<button role="tab" aria-selected="false" data-t="mains">Mains</button>
+<button role="tab" aria-selected="false" data-t="sides">Breads &amp; sides</button>
+</div>
+<div class="dishes" data-p="starters">
+<div class="dish"><div><h3>Vegetable samosas <span class="veg">V</span></h3><p>Crisp pastry, spiced potato and peas, tamarind chutney</p></div><b>£5.50</b></div>
+<div class="dish"><div><h3>Onion bhaji <span class="veg">VG</span></h3><p>Sliced onion in gram flour batter, mint yoghurt</p></div><b>£4.95</b></div>
+<div class="dish"><div><h3>Chicken tikka</h3><p>Marinated overnight, charred in the tandoor</p></div><b>£6.95</b></div>
+<div class="dish"><div><h3>Paneer pakora <span class="veg">V</span></h3><p>Cottage cheese fritters with green chilli</p></div><b>£6.50</b></div>
+</div>
+<div class="dishes" data-p="mains" hidden>
+<div class="dish"><div><h3>Butter chicken</h3><p>Creamy tomato and fenugreek sauce</p></div><b>£12.95</b></div>
+<div class="dish"><div><h3>Lamb rogan josh</h3><p>Kashmiri chilli, slow-cooked for four hours</p></div><b>£14.50</b></div>
+<div class="dish"><div><h3>Paneer &amp; pea curry <span class="veg">V</span></h3><p>Mattar paneer in a gentle masala</p></div><b>£11.50</b></div>
+<div class="dish"><div><h3>Chana masala <span class="veg">VG</span></h3><p>Chickpeas, tomato, ginger and garam masala</p></div><b>£9.95</b></div>
+</div>
+<div class="dishes" data-p="sides" hidden>
+<div class="dish"><div><h3>Garlic naan <span class="veg">V</span></h3><p>Fresh from the tandoor</p></div><b>£3.50</b></div>
+<div class="dish"><div><h3>Pilau rice <span class="veg">VG</span></h3><p>Basmati with whole spices</p></div><b>£3.95</b></div>
+<div class="dish"><div><h3>Bombay potatoes <span class="veg">VG</span></h3><p>Cumin, turmeric and mustard seed</p></div><b>£4.95</b></div>
+<div class="dish"><div><h3>Poppadoms &amp; pickles <span class="veg">V</span></h3><p>Mango chutney, lime pickle, raita</p></div><b>£3.00</b></div>
+</div>
+</div></section>
+<section class="band"><div class="wrap"><h2>Feeding a crowd?</h2><p>Party platters, office lunches and family celebrations. We cater for 10 to 200 guests.</p><a class="btn" href="#">Ask about catering</a></div></section>
+<section id="book"><div class="wrap">
+<div class="center"><h2>Book a table</h2><p>We'll confirm your booking by text within the hour.</p></div>
+<form class="book" onsubmit="event.preventDefault()">
+<label>Date<input type="date" id="b-date"></label>
+<label>Time<select id="b-time"><option>5:30pm</option><option>6:30pm</option><option>7:30pm</option><option>8:30pm</option></select></label>
+<label>Guests<select id="b-guests"><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></label>
+<label>Name<input type="text" id="b-name" autocomplete="name"></label>
+<button class="btn" type="submit">Book</button>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Saffron Lane · 9 Market Street · 01632 960318</span><a href="../index.html">Website by Maya</a></div></footer>
+<script>
+{const bs=document.querySelectorAll('.tabs button');bs.forEach(b=>b.addEventListener('click',()=>{bs.forEach(x=>x.setAttribute('aria-selected',x===b));document.querySelectorAll('[data-p]').forEach(p=>p.hidden=p.dataset.p!==b.dataset.t)}))}
+</script>
+</body>
+</html>

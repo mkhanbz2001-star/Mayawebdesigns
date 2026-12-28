@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BrightNest Cleaning | Sample website by Maya</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#16302B;font:17px/1.6 Manrope,system-ui,sans-serif}
+.sbar{background:#15181D;color:#ddd;font-size:13px;padding:8px 20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.sbar a{color:#7FD1C5;font-weight:600}
+h1,h2,h3{margin:0;line-height:1.1;font-weight:800;letter-spacing:-.02em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px;flex-wrap:wrap;gap:12px}
+.logo{font-weight:800;font-size:24px;color:#16302B;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo i{width:28px;height:28px;border-radius:8px;background:#0E8A6A;display:inline-block;position:relative}
+.logo i::after{content:"";position:absolute;inset:8px 7px 9px;border:3px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg)}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:24px;flex-wrap:wrap;font-weight:600}
+nav ul a{color:#16302B;text-decoration:none}
+.hero{background:#E9F7F2}
+.hero .wrap{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:64px;padding-bottom:72px}
+.hero .copy{flex:1 1 440px;display:flex;flex-direction:column;gap:20px}
+.hero h1{font-size:clamp(40px,5.5vw,64px)}
+.hero h1 span{color:#0E8A6A}
+.ticks{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-weight:600}
+.ticks li{display:flex;gap:10px;align-items:center}
+.ticks li::before{content:"✓";width:24px;height:24px;border-radius:50%;background:#0E8A6A;color:#fff;font-size:13px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.calc{flex:1 1 380px;background:#fff;border-radius:20px;padding:30px;box-shadow:0 24px 50px -24px rgba(14,138,106,.45);display:flex;flex-direction:column;gap:18px}
+.calc h2{font-size:24px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:600}
+.step{display:flex;align-items:center;gap:10px}
+.step button{width:44px;height:44px;border-radius:12px;border:2px solid #CDE9E0;background:#fff;font:inherit;font-size:22px;font-weight:800;color:#0E8A6A;cursor:pointer}
+.step output{min-width:28px;text-align:center;font-size:20px;font-weight:800}
+.freq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.freq button{font:inherit;font-weight:600;font-size:14px;padding:12px 6px;border-radius:12px;border:2px solid #CDE9E0;background:#fff;color:#16302B;cursor:pointer;min-height:44px}
+.freq button[aria-pressed=true]{border-color:#0E8A6A;background:#E9F7F2;color:#0B6E55}
+.total{background:#16302B;color:#fff;border-radius:14px;padding:18px 20px;display:flex;justify-content:space-between;align-items:baseline}
+.total b{font-size:34px}
+.btn{display:inline-block;text-align:center;background:#0E8A6A;color:#fff;text-decoration:none;font-weight:800;padding:15px 26px;border-radius:12px}
+section{padding:84px 0}
+.head{max-width:620px;margin-bottom:36px}
+.head h2{font-size:clamp(32px,4vw,44px)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
+.svc article{border:1px solid #DCEFE8;border-radius:20px;overflow:hidden;background:#fff}
+.svc img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.svc div{padding:24px}
+.svc h3{font-size:22px;margin-bottom:6px}
+.svc .plain{background:#E9F7F2;display:flex;flex-direction:column;justify-content:center;padding:32px}
+.svc .plain ul{margin:10px 0 0;padding-left:20px}
+.promise{background:#16302B;color:#D8EFE7;border-radius:24px;padding:44px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+.promise h2{color:#fff;font-size:34px}
+footer{padding:32px 0;font-size:15px;color:#4B6660}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#0E8A6A}
+</style>
+</head>
+<body>
+<div class="sbar"><span>Sample website designed by Maya. This business is made up.</span><a href="../portfolio.html">&larr; Back to portfolio</a></div>
+<nav><div class="wrap"><a class="logo" href="#"><i></i>BrightNest</a><ul><li><a href="#services">Services</a></li><li><a href="#promise">Our promise</a></li><li><a href="#quote">Get a price</a></li></ul></div></nav>
+<header class="hero" id="quote"><div class="wrap">
+<div class="copy">
+<h1>A spotless home, <span>without lifting a finger.</span></h1>
+<p>Regular cleans, deep cleans and end-of-tenancy cleans by a friendly, vetted local team. Same cleaner every visit.</p>
+<ul class="ticks"><li>All cleaning products included</li><li>Fully insured and DBS checked</li><li>Skip or cancel any visit</li></ul>
+</div>
+<div class="calc" aria-live="polite">
+<h2>Get an instant price</h2>
+<div class="row">Bedrooms<div class="step"><button type="button" data-k="bed" data-d="-1" aria-label="Fewer bedrooms">–</button><output id="bed">2</output><button type="button" data-k="bed" data-d="1" aria-label="More bedrooms">+</button></div></div>
+<div class="row">Bathrooms<div class="step"><button type="button" data-k="bath" data-d="-1" aria-label="Fewer bathrooms">–</button><output id="bath">1</output><button type="button" data-k="bath" data-d="1" aria-label="More bathrooms">+</button></div></div>
+<div><p style="margin:0 0 8px;font-weight:600">How often?</p><div class="freq">
+<button type="button" data-f="0.85" aria-pressed="true">Weekly</button>
+<button type="button" data-f="0.92" aria-pressed="false">Fortnightly</button>
+<button type="button" data-f="1.25" aria-pressed="false">One-off</button>
+</div></div>
+<div class="total"><span>Price per clean</span><b id="price">£54</b></div>
+<a class="btn" href="#">Book this clean</a>
+<p style="margin:0;font-size:13px;color:#4B6660">Sample prices for illustration.</p>
+</div>
+</div></header>
+<main>
+<section id="services"><div class="wrap">
+<div class="head"><h2>What we clean</h2><p>From weekly tidy-ups to the clean before you hand back the keys.</p></div>
+<div class="svc">
+<article><img src="img/clean-vacuum.jpg" alt="Cleaner vacuuming a living room"><div><h3>Regular home cleaning</h3><p>Kitchens, bathrooms, floors and dusting, done the same way every time.</p></div></article>
+<article><img src="img/clean-window.jpg" alt="Cleaner cleaning a large window"><div><h3>Deep &amp; spring cleans</h3><p>Inside cupboards, behind appliances, windows and skirting boards.</p></div></article>
+<article class="plain"><h3>End of tenancy</h3><p>A checklist-based clean that landlords and letting agents expect.</p><ul><li>Oven and hob degrease</li><li>Limescale removal</li><li>Inside all cupboards</li></ul></article>
+</div>
+</div></section>
+<section id="promise" style="padding-top:0"><div class="wrap"><div class="promise">
+<div><h2>Not happy? We'll come back free.</h2><p>Tell us within 24 hours and we'll re-clean anything we missed.</p></div>
+<a class="btn" href="#quote">Get my price</a>
+</div></div></section>
+</main>
+<footer><div class="wrap"><span>BrightNest Cleaning · 01632 960427 · hello@brightnest.example</span><a href="../index.html">Website by Maya</a></div></footer>
+<script>
+{const s={bed:2,bath:1,f:.85};const lim={bed:[1,6],bath:[1,4]};
+const draw=()=>{document.getElementById('bed').textContent=s.bed;document.getElementById('bath').textContent=s.bath;
+const p=Math.round((30+s.bed*8+s.bath*8)*s.f);document.getElementById('price').textContent='£'+p};
+document.querySelectorAll('[data-k]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.k;s[k]=Math.min(lim[k][1],Math.max(lim[k][0],s[k]+ +b.dataset.d));draw()}));
+const fs=document.querySelectorAll('[data-f]');fs.forEach(b=>b.addEventListener('click',()=>{fs.forEach(x=>x.setAttribute('aria-pressed',x===b));s.f=+b.dataset.f;draw()}));draw()}
+</script>
+</body>
+</html>

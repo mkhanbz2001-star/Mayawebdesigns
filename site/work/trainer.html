@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coach Dani Reeve | Sample website by Maya</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#141414;color:#F2F2F2;font:17px/1.6 Inter,system-ui,sans-serif}
+.sbar{background:#000;color:#bbb;font-size:13px;padding:8px 20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.sbar a{color:#7FD1C5;font-weight:600}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;margin:0;line-height:.95;letter-spacing:.01em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px;flex-wrap:wrap;gap:12px}
+.logo{font-family:Anton;font-size:26px;color:#fff;text-decoration:none;text-transform:uppercase}
+.logo span{color:#FF4D2E}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:24px;flex-wrap:wrap;font-weight:600;font-size:15px}
+nav ul a{color:#F2F2F2;text-decoration:none}
+.btn{display:inline-block;background:#FF4D2E;color:#141414;text-decoration:none;font-weight:800;padding:16px 28px;text-transform:uppercase;letter-spacing:.06em;font-size:15px}
+.hero{position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:0;align-items:center;padding-top:24px;padding-bottom:0}
+.hero h1{font-size:clamp(62px,10vw,140px);position:relative;z-index:2}
+.hero h1 span{color:#FF4D2E;display:block}
+.hero p{font-size:19px;color:#CFCFCF;max-width:460px;margin:20px 0 28px}
+.hero .pic{clip-path:polygon(18% 0,100% 0,100% 100%,0 100%);min-height:520px;background:url(img/pt-coach.jpg) 30% center/cover}
+.marquee{background:#FF4D2E;color:#141414;font-family:Anton;font-size:28px;text-transform:uppercase;white-space:nowrap;overflow:hidden;padding:14px 0;transform:rotate(-1.5deg);margin:-14px -20px 0;position:relative;z-index:3}
+section{padding:96px 0}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.plan{background:#1E1E1E;border:1px solid #2E2E2E;padding:32px;display:flex;flex-direction:column;gap:14px}
+.plan.hot{background:#FF4D2E;color:#141414;border-color:#FF4D2E}
+.plan h3{font-size:34px}
+.plan .p{font-family:Anton;font-size:56px;line-height:1}
+.plan .p small{font-family:Inter;font-size:16px;font-weight:600}
+.plan ul{margin:0;padding-left:20px}
+.plan .btn{margin-top:auto;text-align:center;background:#F2F2F2}
+.sec-title{font-size:clamp(44px,6vw,80px);margin-bottom:40px}
+.sec-title span{color:#FF4D2E}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:48px;align-items:center}
+.how img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;filter:grayscale(.2) contrast(1.05)}
+.how ol{list-style:none;padding:0;margin:0;counter-reset:s;display:flex;flex-direction:column;gap:22px}
+.how li{counter-increment:s;display:grid;grid-template-columns:64px 1fr;gap:14px}
+.how li::before{content:counter(s);font-family:Anton;font-size:52px;color:#FF4D2E;line-height:1}
+.how b{display:block;font-size:19px;color:#fff}
+.how li span{color:#BDBDBD}
+.cta{text-align:center;border-top:1px solid #2E2E2E}
+.cta h2{font-size:clamp(48px,7vw,96px);margin-bottom:20px}
+footer{border-top:1px solid #2E2E2E;padding:28px 0;font-size:14px;color:#9A9A9A}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#FF4D2E}
+</style>
+</head>
+<body>
+<div class="sbar"><span>Sample website designed by Maya. This business is made up.</span><a href="../portfolio.html">&larr; Back to portfolio</a></div>
+<nav><div class="wrap"><a class="logo" href="#">Coach <span>Dani</span> Reeve</a><ul><li><a href="#plans">Plans</a></li><li><a href="#how">How it works</a></li><li><a class="btn" href="#cta" style="padding:10px 18px">Free consult</a></li></ul></div></nav>
+<header class="hero"><div class="wrap">
+<div><h1>Stronger<span>in 12 weeks</span></h1><p>One-to-one personal training for busy people. Clear plans, honest coaching and results you can feel, whatever your starting point.</p><a class="btn" href="#cta">Book a free consultation</a></div>
+<div class="pic" role="img" aria-label="Personal trainer coaching a client with a dumbbell"></div>
+</div>
+<div class="marquee" aria-hidden="true">Strength · Fat loss · Confidence · Mobility · Strength · Fat loss · Confidence · Mobility · Strength · Fat loss</div>
+</header>
+<main>
+<section id="plans"><div class="wrap">
+<h2 class="sec-title">Pick your <span>plan</span></h2>
+<div class="plans">
+<div class="plan"><h3>Kickstart</h3><div class="p">£35<small> / session</small></div><ul><li>One-to-one in the gym</li><li>Personal programme</li><li>Pay as you go</li></ul><a class="btn" href="#">Choose</a></div>
+<div class="plan hot"><h3>12-week transform</h3><div class="p">£299<small> / month</small></div><ul><li>2 sessions a week</li><li>Nutrition guidance</li><li>Weekly check-ins on WhatsApp</li></ul><a class="btn" href="#" style="background:#141414;color:#fff">Choose</a></div>
+<div class="plan"><h3>Online coaching</h3><div class="p">£79<small> / month</small></div><ul><li>App-based programme</li><li>Form checks by video</li><li>Train anywhere</li></ul><a class="btn" href="#">Choose</a></div>
+</div>
+</div></section>
+<section id="how" style="padding-top:0"><div class="wrap how">
+<img src="img/pt-squat.jpg" alt="Coach spotting a client on the squat rack">
+<div><h2 class="sec-title" style="margin-bottom:28px">How it <span>works</span></h2>
+<ol>
+<li><span><b>Free consultation</b>A 20-minute chat about your goals, injuries and schedule.</span></li>
+<li><span><b>Your plan</b>A programme built around you, not a template.</span></li>
+<li><span><b>Train &amp; track</b>We measure progress every four weeks and adjust as you go.</span></li>
+</ol></div>
+</div></section>
+<section id="cta" class="cta"><div class="wrap"><h2>Ready? <span style="color:#FF4D2E">Let's go.</span></h2><a class="btn" href="#">Book my free consult</a></div></section>
+</main>
+<footer><div class="wrap"><span>Coach Dani Reeve · Personal Training · 01632 960671</span><a href="../index.html">Website by Maya</a></div></footer>
+</body>
+</html>

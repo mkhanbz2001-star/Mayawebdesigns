@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stillwater Yoga | Sample website by Maya</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500&family=Mulish:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#FAF8F4;color:#3A3A36;font:17px/1.8 Mulish,system-ui,sans-serif;font-weight:300}
+.sbar{background:#15181D;color:#ddd;font-size:13px;padding:8px 20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-weight:400;line-height:1.6}
+.sbar a{color:#7FD1C5;font-weight:600}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:400;margin:0;line-height:1.1}
+.wrap{max-width:1000px;margin:0 auto;padding:0 28px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:30px 40px}
+.logo{font-family:Cormorant;font-size:24px;letter-spacing:.3em;text-transform:uppercase;color:#3A3A36;text-decoration:none}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:32px;flex-wrap:wrap;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+nav ul a{color:#3A3A36;text-decoration:none}
+.hero{text-align:center;padding:90px 28px 70px}
+.hero h1{font-size:clamp(48px,7vw,88px)}
+.hero p{max-width:480px;margin:24px auto 36px;color:#6A6A62}
+.btn{display:inline-block;color:#fff;background:#7C8B6F;text-decoration:none;padding:15px 38px;border-radius:99px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
+.wide{width:100%;height:min(56vw,560px);object-fit:cover;display:block}
+section{padding:110px 0}
+.offer{text-align:center}
+.offer h2{font-size:clamp(36px,5vw,54px);margin-bottom:12px}
+.offer .price{font-family:Cormorant;font-size:72px;color:#7C8B6F;line-height:1;margin:18px 0}
+.tt{width:100%;border-collapse:collapse;font-size:16px}
+.tt th{font-weight:600;text-align:left;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#7C8B6F;padding:12px 8px;border-bottom:1px solid #DAD6CC}
+.tt td{padding:16px 8px;border-bottom:1px solid #ECE8DF;vertical-align:top}
+.tt td:first-child{font-family:Cormorant;font-size:22px;white-space:nowrap}
+.scroll{overflow-x:auto}
+.classes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:48px;text-align:center}
+.classes h3{font-size:30px;margin-bottom:8px}
+.circle{width:12px;height:12px;border-radius:50%;background:#C9B99A;margin:0 auto 18px}
+footer{text-align:center;padding:50px 20px;font-size:14px;color:#6A6A62;border-top:1px solid #ECE8DF}
+footer a{color:#7C8B6F}
+</style>
+</head>
+<body>
+<div class="sbar"><span>Sample website designed by Maya. This business is made up.</span><a href="../portfolio.html">&larr; Back to portfolio</a></div>
+<nav><a class="logo" href="#">Stillwater</a><ul><li><a href="#classes">Classes</a></li><li><a href="#timetable">Timetable</a></li><li><a href="#offer">Intro offer</a></li></ul></nav>
+<header class="hero">
+<h1>Breathe. Move.<br>Come back to yourself.</h1>
+<p>A small, calm yoga studio with classes for every body and every level. Mats, blocks and blankets provided.</p>
+<a class="btn" href="#timetable">See the timetable</a>
+</header>
+<img class="wide" src="img/yoga-class.jpg" alt="Students holding warrior two pose in a bright studio">
+<main>
+<section id="classes"><div class="wrap classes">
+<div><div class="circle"></div><h3>Slow flow</h3><p>Gentle, mindful movement linked with the breath. Perfect for beginners.</p></div>
+<div><div class="circle"></div><h3>Vinyasa</h3><p>A stronger, flowing practice to build heat, strength and focus.</p></div>
+<div><div class="circle"></div><h3>Restore</h3><p>Long, supported holds and deep relaxation to end the week.</p></div>
+</div></section>
+<section id="timetable" style="padding-top:0"><div class="wrap">
+<h2 style="font-size:48px;text-align:center;margin-bottom:36px">This week</h2>
+<div class="scroll"><table class="tt">
+<thead><tr><th>Day</th><th>Morning</th><th>Evening</th></tr></thead>
+<tbody>
+<tr><td>Monday</td><td>7:00 Slow flow</td><td>18:30 Vinyasa</td></tr>
+<tr><td>Tuesday</td><td>9:30 Gentle yoga</td><td>19:00 Slow flow</td></tr>
+<tr><td>Wednesday</td><td>7:00 Vinyasa</td><td>18:30 Yin</td></tr>
+<tr><td>Thursday</td><td>9:30 Pregnancy yoga</td><td>19:00 Vinyasa</td></tr>
+<tr><td>Friday</td><td>7:00 Slow flow</td><td>18:00 Restore</td></tr>
+<tr><td>Weekend</td><td>Sat 9:00 All levels</td><td>Sun 17:00 Restore</td></tr>
+</tbody></table></div>
+</div></section>
+<section id="offer" style="background:#EFEBE2"><div class="wrap offer">
+<h2>New to Stillwater?</h2>
+<p>Two weeks of unlimited classes to find what suits you.</p>
+<div class="price">£25</div>
+<a class="btn" href="#">Start your two weeks</a>
+</div></section>
+</main>
+<footer>Stillwater Yoga · The Old Chapel, Bridge Street · hello@stillwateryoga.example<br><a href="../index.html">Website by Maya</a></footer>
+</body>
+</html>

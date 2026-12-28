@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ivy &amp; Ember Photography | Sample website by Maya</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#0C0C0C;color:#E9E4DD;font:16px/1.8 Montserrat,system-ui,sans-serif}
+.sbar{background:#000;color:#bbb;font-size:13px;padding:8px 20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;line-height:1.6}
+.sbar a{color:#7FD1C5;font-weight:500}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;margin:0;line-height:1.05}
+.cap{font-size:12px;letter-spacing:.35em;text-transform:uppercase;color:#A89F94}
+.hero{position:relative;height:min(92vh,820px);min-height:520px;background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.55)),url(img/wed-1.jpg) center 30%/cover;display:flex;flex-direction:column}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:28px 40px}
+nav a{color:#E9E4DD;text-decoration:none}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:30px;flex-wrap:wrap}
+.hero .mid{margin:auto;text-align:center;padding:0 20px 60px}
+.hero h1{font-size:clamp(54px,9vw,120px);color:#fff}
+.hero h1 i{display:block;font-size:.45em;margin-top:10px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+section{padding:110px 0}
+.intro{max-width:700px;margin:0 auto;text-align:center}
+.intro h2{font-size:clamp(34px,5vw,52px);font-style:italic;margin:16px 0 20px}
+.intro p{color:#B8B0A6}
+.gallery{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block}
+.g1{grid-column:span 5;aspect-ratio:5/6}.g2{grid-column:span 7;aspect-ratio:7/6}
+.g3{grid-column:span 7;aspect-ratio:7/6}.g4{grid-column:span 5;aspect-ratio:5/6}
+@media(max-width:700px){.gallery>*{grid-column:1/-1!important;aspect-ratio:4/5!important}}
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));border-top:1px solid #2A2725}
+.pk div{padding:40px 32px 40px 0;border-bottom:1px solid #2A2725}
+.pk h3{font-size:34px;margin:10px 0}
+.pk .p{font-family:'Cormorant Garamond';font-size:30px;color:#fff}
+.pk ul{padding-left:18px;color:#B8B0A6;margin:12px 0 0}
+.enq{text-align:center}
+.enq h2{font-size:clamp(40px,6vw,72px);font-style:italic;margin:14px 0 24px}
+.btn{display:inline-block;border:1px solid #E9E4DD;color:#E9E4DD;text-decoration:none;padding:16px 40px;font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+.btn:hover{background:#E9E4DD;color:#0C0C0C}
+footer{text-align:center;padding:40px 20px;font-size:13px;color:#8C847A;border-top:1px solid #2A2725}
+footer a{color:#E9E4DD}
+</style>
+</head>
+<body>
+<div class="sbar"><span>Sample website designed by Maya. This business is made up.</span><a href="../portfolio.html">&larr; Back to portfolio</a></div>
+<header class="hero">
+<nav><a href="#" class="cap" style="color:#fff">Ivy &amp; Ember</a><ul class="cap"><li><a href="#work">Work</a></li><li><a href="#packages">Packages</a></li><li><a href="#enquire">Enquire</a></li></ul></nav>
+<div class="mid"><p class="cap" style="color:#E9E4DD">Wedding photography</p><h1>Ivy &amp; Ember<i>honest, unposed, timeless</i></h1></div>
+</header>
+<main>
+<section><div class="wrap intro">
+<p class="cap">Hello</p>
+<h2>The moments in between are the ones you'll treasure.</h2>
+<p>We photograph weddings in a relaxed, documentary style: real laughter, quiet glances and the whole day as it happened. Booking weddings across the UK for next year.</p>
+</div></section>
+<section id="work" style="padding-top:0"><div class="wrap gallery">
+<img class="g1" src="img/wed-2.jpg" alt="Bride holding her groom's face and smiling">
+<img class="g2" src="img/wed-3.jpg" alt="Couple in traditional Indian wedding dress gazing at each other">
+<img class="g3" src="img/wed-4.jpg" alt="Bride and groom embracing under warm bulb lights">
+<img class="g4" src="img/wed-1.jpg" alt="Bride in a beaded gown beside her groom" style="object-position:center 20%">
+</div></section>
+<section id="packages" style="padding-top:0"><div class="wrap">
+<p class="cap" style="margin-bottom:24px">Packages</p>
+<div class="pk">
+<div><p class="cap">Intimate</p><h3>Ceremony &amp; portraits</h3><p class="p">£950</p><ul><li>4 hours of coverage</li><li>300+ edited images</li><li>Online gallery</li></ul></div>
+<div><p class="cap">Full day</p><h3>Prep to first dance</h3><p class="p">£1,650</p><ul><li>10 hours of coverage</li><li>600+ edited images</li><li>Pre-wedding shoot</li></ul></div>
+<div><p class="cap">Heirloom</p><h3>Full day &amp; album</h3><p class="p">£2,250</p><ul><li>Everything in Full day</li><li>Second photographer</li><li>Hand-bound linen album</li></ul></div>
+</div>
+</div></section>
+<section id="enquire" style="padding-top:0"><div class="wrap enq">
+<p class="cap">Your date</p>
+<h2>Tell us about your day</h2>
+<a class="btn" href="#">Check availability</a>
+</div></section>
+</main>
+<footer>Ivy &amp; Ember Photography · hello@ivyandember.example · <a href="../index.html">Website by Maya</a></footer>
+</body>
+</html>
